@@ -10,4 +10,4 @@ SpotlerAutomate toon ook de mails en SMS berichten die verstuurd zijn door Spotl
 
 In deze handleiding wordt stap voor stap de werking van de features van SpotlerAutomate toegelicht.
 
-* [Contacten Synchroniseren]()
+* [Contacten Synchroniseren](https://github.com/AutomateValue/Support/wiki/Contact-Sync)
