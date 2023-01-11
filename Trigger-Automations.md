@@ -90,9 +90,15 @@ We can stop an Automation in the same way we started an Automation, by creating 
 
 Create a _Spotler Job_ with the operation **Stop Automation**.
 
-We also select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_ and trigger the Automation to stop.
+We select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_ and trigger the Automation to stop.
 
 ![image](https://user-images.githubusercontent.com/8554104/211825263-5831e971-17a5-43de-ba3a-40f6a734d51d.png)
+
+This will stop for this contact, all the runs for this specific Automation.
+
+If you only want to stop a specific run, you can use the _AutomationContactId_ from the automation that was started. No other parameters are needed, except for the _AutomationContactId_.
+
+<img width="248" alt="image" src="https://user-images.githubusercontent.com/8554104/211827793-f4526d83-d1ad-446c-8d02-4aa45318a323.png">
 
 
 # Campaigns
