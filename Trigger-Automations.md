@@ -2,7 +2,7 @@
 
 Spotler has the [Automations module](https://helpcenter.spotler.nl/hc/en-us/articles/4403836193938-Introduction-Automations) and the older [Campaign module](https://helpcenter.spotler.nl/hc/en-us/articles/360034938254-Introduction-getting-started-with-campaigns). With these modules it is possible to send 1-on-1 mails based on certain changes, fully automated.
 
-With SpotlerAutomate you can also trigger these Automations (and Campaigns) from within Dynamics 365. Consider, for example, a welcome process for new customers, an e-mail with a brochure or an automatic 'customer lifecycle campaign' that is relevant to the recipient.
+With SpotlerAutomate you can also trigger these Automations (and Campaigns) from within Dynamics 365. Consider, for example, a welcome process for new customers, an e-mail with a brochure or an automatic _'customer lifecycle campaign'_ that is relevant to the recipient.
 
 # Automations
 
@@ -84,13 +84,13 @@ crosssell={123,567,891}
 
 ## Stop Automation
 
-Sometimes we want to stop an already running Automation. For example, when a 'New Customer Journey'-Automation is started, but the customer canceled the buy.
+Sometimes we want to stop an already running Automation. For example, when a _'New Customer Journey'_-Automation is started, but the customer canceled the buy.
 
 We can stop an Automation in the same way we started an Automation, by creating a _Spotler Job_.
 
 Create a _Spotler Job_ with the operation **Stop Automation**.
 
-We select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_ and trigger the Automation to stop.
+We select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_ and this triggers the Automation to stop.
 
 ![image](https://user-images.githubusercontent.com/8554104/211825263-5831e971-17a5-43de-ba3a-40f6a734d51d.png)
 
