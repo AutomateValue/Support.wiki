@@ -30,7 +30,7 @@ In Spotler, under Automation > Publisher, you can see then number of the times t
 
 ![image](https://user-images.githubusercontent.com/8554104/211821875-69e70955-7889-4abc-b5de-c3ac16d1287f.png)
 
-When the Automation has been triggered, the Spotler Job will be updated with the result. When successful the Result Code will be OK and _AutomationContactId_ will have a value. This value represents the specific run that is started, which optional can be used to stop the Automation. 
+When the Automation has been triggered, the _Spotler Job_ will be updated with the result. When successful the _Result Code_ will be `OK` and _AutomationContactId_ will have a value. This value represents the specific run that is started, which optionally can be used to stop the Automation. 
 
 ![image](https://user-images.githubusercontent.com/8554104/211825559-90ecc5f6-23f5-4fdb-8046-c1d233300a66.png)
 
