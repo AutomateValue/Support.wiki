@@ -22,7 +22,7 @@ Select the Customer (=Account/Contact) or a Lead for wich you want to start the 
 
 Select the desired Automation you want to trigger. Keep in mind that the list contains both Automations (🚀) and Campaigns (📢)!
 
-Now press **Save** to create the _Spotler Job_ and trigger the Automation.
+Now press **Save** to create the _Spotler Job_ and trigger the Automation to start.
 
 ![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
 
@@ -30,10 +30,13 @@ In Spotler, under Automation > Publisher, you can see then number of the times t
 
 ![image](https://user-images.githubusercontent.com/8554104/211821875-69e70955-7889-4abc-b5de-c3ac16d1287f.png)
 
+When the Automation has been triggered, the Spotler Job will be updated with the result. When successful the Result Code will be OK and _AutomationContactId_ will have a value. This value represents the specific run that is started, which optional can be used to stop the Automation. 
+
+![image](https://user-images.githubusercontent.com/8554104/211825559-90ecc5f6-23f5-4fdb-8046-c1d233300a66.png)
 
 ### Automation Fields
 
-It is possible to personalize messages that are sent by Automations with data from Dynamics 365. This data can be added when we trigger an automation, and therefore doesn't need to be known to Spotler.
+It is possible to personalize messages that are sent by Automations with data from Dynamics 365. This data can be added when we trigger an automation, and therefore doesn't need to be known to Spotler beforehand.
 
 To define which data can be added to a trigger, we add [Automation Fields to message(s)](https://helpcenter.spotler.nl/hc/en-us/articles/360012079993-Trigger-automations#h_01G7AM77R22TZSSNGRWCK6HPMB), like `[automationfield:invoiceEmail]`. When we do this, the automation field `invoiceEmail` will become available to add to the trigger.
 
@@ -80,6 +83,17 @@ crosssell={123,567,891}
 ```
 
 ## Stop Automation
+
+Sometimes we want to stop an already running Automation. For example, when a 'New Customer Journey'-Automation is started, but the customer canceled the buy.
+
+We can stop an Automation in the same way we started an Automation, by creating a _Spotler Job_.
+
+Create a _Spotler Job_ with the operation **Stop Automation**.
+
+We also select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_ and trigger the Automation to stop.
+
+![image](https://user-images.githubusercontent.com/8554104/211825263-5831e971-17a5-43de-ba3a-40f6a734d51d.png)
+
 
 # Campaigns
 
