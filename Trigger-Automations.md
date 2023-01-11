@@ -53,6 +53,18 @@ invoiceEmail=invoice@company.com
 invoiceVatNumber=NL123456
 ```
 
+When the type hint is a `PRODUCTLIST`, we can add more than one value to the Automation Field. They need to be placed in curly brackets, separated by commas (like `{<STRING>,<STRING>,<STRING>,etc}`).
+
+So:
+```
+crosssell={<PRODUCTLIST>}
+```
+Becomes:
+```
+crosssell={123,567,891}
+```
+
+
 ## Stop Automation
 
 # Campaigns
