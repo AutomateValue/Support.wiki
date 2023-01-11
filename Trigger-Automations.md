@@ -98,7 +98,7 @@ This will stop for this contact, all the runs for this specific Automation.
 
 If you only want to stop a specific run, you can use the _AutomationContactId_ from the automation that was started. No other parameters are needed, except for the _AutomationContactId_.
 
-<img width="248" alt="image" src="https://user-images.githubusercontent.com/8554104/211827793-f4526d83-d1ad-446c-8d02-4aa45318a323.png">
+![image](https://user-images.githubusercontent.com/8554104/211827793-f4526d83-d1ad-446c-8d02-4aa45318a323.png)
 
 
 # Campaigns
