@@ -1,0 +1,34 @@
+# Introduction
+
+Spotler has the [Automations module](https://helpcenter.spotler.nl/hc/en-us/articles/4403836193938-Introduction-Automations) and the older [Campaign module](https://helpcenter.spotler.nl/hc/en-us/articles/360034938254-Introduction-getting-started-with-campaigns). With these modules it is possible to send 1-on-1 mails based on certain changes, fully automated.
+
+With SpotlerAutomate you can also trigger these Automations (and Campaigns) from within Dynamics 365. Consider, for example, a welcome process for new customers, an e-mail with a brochure or an automatic 'customer lifecycle campaign' that is relevant to the recipient.
+
+# Automations
+
+An Automation needs to be created in Spotler. Add an External Trigger and give it a good label (this label will be visible in Dynamics 365). This will automatically generate a Code.
+
+![image](https://user-images.githubusercontent.com/8554104/211743745-ef325dca-332a-4b97-9ec9-42227ef4cf8b.png)
+
+Don't forget to change the status of the Automaton to _Final_ and [publish it](https://helpcenter.spotler.nl/hc/en-us/articles/4407729601042-Publisher).
+
+Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
+
+## Start Automation
+
+## Stop Automation
+
+# Campaigns
+
+A Campagne needs to be created in Spotler. Add an External Trigger and give it a good name (this name will be visible in Dynamics 365). This will generate automatically a Campagne Code.
+
+![image](https://user-images.githubusercontent.com/8554104/211740729-59a2e8b4-51d5-42d9-8b7b-8ed7d4af5d8f.png)
+
+Don't forget to change the status of the Campagne to _Active_.
+
+Twice a day, Ccampaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
+
+## Start Campaign
+
+
+## Stop Campaign
