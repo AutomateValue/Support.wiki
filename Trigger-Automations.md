@@ -16,13 +16,28 @@ Twice a day, Automations will be synchronized to Dynamics 365. You can also refr
 
 ## Start Automation
 
+To start an Automation from Dynamics 365, we create a _Spotler Job_ with the operation **Start Automation**.
+
+Select the Customer (=Account/Contact) or a Lead for wich you want to start the Automation.
+
+Select the desired Automation you want to trigger. Keep in mind that the list contains both Automations (🚀) and Campaigns (📢)!
+
+Now press **Save** to create the _Spotler Job_ and trigger the Automation.
+
+![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
+
+In Spotler, under Automation > Publisher, you can see then number of the times the published Automation is triggered. From here it is also possible to see the [Report](https://helpcenter.spotler.nl/hc/en-us/articles/5498046682514-Report-Automation).
+
+![image](https://user-images.githubusercontent.com/8554104/211821875-69e70955-7889-4abc-b5de-c3ac16d1287f.png)
+
+
 ### Automation Fields
 
 It is possible to personalize messages that are sent by Automations with data from Dynamics 365. This data can be added when we trigger an automation, and therefore doesn't need to be known to Spotler.
 
 To define which data can be added to a trigger, we add [Automation Fields to message(s)](https://helpcenter.spotler.nl/hc/en-us/articles/360012079993-Trigger-automations#h_01G7AM77R22TZSSNGRWCK6HPMB), like `[automationfield:invoiceEmail]`. When we do this, the automation field `invoiceEmail` will become available to add to the trigger.
 
-When we create a Spotler Job in Dynamics 365 and select the operation Start Automation, the Automation Fields will be prepopulated with all the possible fields and the expected type of the value (`STRING`, `URL` or `PRODUCTLIST`). The fields are separated with semicolons, but you can also use `Enter`s.
+When we create a **Spotler Job** in Dynamics 365 and select the operation **Start Automation**, the Automation Fields will be prepopulated with all the possible fields and the expected type of the value (`STRING`, `URL` or `PRODUCTLIST`). The fields are separated with semicolons, but you can also use `Enter`s.
 
 ![image](https://user-images.githubusercontent.com/8554104/211813194-a5e16af5-3328-4d84-a828-fb827ec827d5.png)
 
