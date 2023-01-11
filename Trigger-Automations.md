@@ -20,13 +20,13 @@ Twice a day, Automations will be synchronized to Dynamics 365. You can also refr
 
 It is possible to personalize messages that are sent by Automations with data from Dynamics 365. This data can be added when we trigger an automation, and therefore doesn't need to be known to Spotler.
 
-To define which data can be added to a trigger, we add [Automation Fields to message(s)](https://helpcenter.spotler.nl/hc/en-us/articles/360012079993-Trigger-automations#h_01G7AM77R22TZSSNGRWCK6HPMB), like `[automationfield:invoiceEmail]`. When we do this, the automation field invoiceEmail will become available to add to the trigger.
+To define which data can be added to a trigger, we add [Automation Fields to message(s)](https://helpcenter.spotler.nl/hc/en-us/articles/360012079993-Trigger-automations#h_01G7AM77R22TZSSNGRWCK6HPMB), like `[automationfield:invoiceEmail]`. When we do this, the automation field `invoiceEmail` will become available to add to the trigger.
 
-When we create a Spotler Job in Dynamics 365 and select the operation Start Automation, the Automation Fields will be prepopulated with all the possible fields and the expected type of the value (`STRING`, `URL` or `PRODUCTLIST`). The fields are separated with semicolons, but you can also use Enters.
+When we create a Spotler Job in Dynamics 365 and select the operation Start Automation, the Automation Fields will be prepopulated with all the possible fields and the expected type of the value (`STRING`, `URL` or `PRODUCTLIST`). The fields are separated with semicolons, but you can also use `Enter`s.
 
 ![image](https://user-images.githubusercontent.com/8554104/211813194-a5e16af5-3328-4d84-a828-fb827ec827d5.png)
 
-We need to replace the type hint with the actual data we want to pass to the Automation. Leave it blank or remove the Automation Fields, if you don't want to pass a value. The following examples are all valid:
+We need to replace the type hint with the actual data we want to pass to the Automation. Leave it blank or remove the _Automation Field_, if you don't want to pass a value. The following examples are all valid:
 
 ```
 invoiceEmail=invoice@company.com;invoiceCode=;invoiceVatNumber=NL123456
@@ -63,7 +63,6 @@ Becomes:
 ```
 crosssell={123,567,891}
 ```
-
 
 ## Stop Automation
 
