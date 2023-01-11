@@ -94,9 +94,9 @@ We select the Customer or Lead and the Automation we want to stop. Press **Save*
 
 ![image](https://user-images.githubusercontent.com/8554104/211825263-5831e971-17a5-43de-ba3a-40f6a734d51d.png)
 
-This will stop for this contact, all the runs for this specific Automation.
+This will stop all the running automations for this specific Automation and Contact.
 
-### Stop an automation run
+### Stop one running automation
 
 If you only want to stop a specific run, you can use the _AutomationContactId_. The _AutomationContactId_ is stored in the _Spotler Job_ that triggered the Automation to start. No other parameters are needed, except for the _AutomationContactId_.
 
