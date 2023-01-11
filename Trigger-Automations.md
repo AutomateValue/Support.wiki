@@ -98,7 +98,7 @@ This will stop for this contact, all the runs for this specific Automation.
 
 ### Stop an automation run
 
-If you only want to stop a specific run, you can use the _AutomationContactId_ from the automation that was started. No other parameters are needed, except for the _AutomationContactId_.
+If you only want to stop a specific run, you can use the _AutomationContactId_. The _AutomationContactId_ is stored in the _Spotler Job_ that triggered the Automation to start. No other parameters are needed, except for the _AutomationContactId_.
 
 ![image](https://user-images.githubusercontent.com/8554104/211827793-f4526d83-d1ad-446c-8d02-4aa45318a323.png)
 
