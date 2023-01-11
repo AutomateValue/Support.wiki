@@ -16,6 +16,10 @@ Twice a day, Automations will be synchronized to Dynamics 365. You can also refr
 
 ## Start Automation
 
+### Automation Fields
+
+It is possible to personalize messages that are sent by Automations with data from Dynamics 365. This data can be added when we trigger an automation, and therefore doesn't need to be known to Spotler. To define which data can be added, we add [Automation Fields to a message](https://helpcenter.spotler.nl/hc/en-us/articles/360012079993-Trigger-automations#h_01G7AM77R22TZSSNGRWCK6HPMB).
+
 ## Stop Automation
 
 # Campaigns
