@@ -12,15 +12,15 @@ An Automation needs to be created in Spotler. Add an External Trigger and give i
 
 Don't forget to change the status of the Automaton to _Final_ and [publish it](https://helpcenter.spotler.nl/hc/en-us/articles/4407729601042-Publisher).
 
-Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
+Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations**.
 
 ## Start Automation
 
 To start an Automation from Dynamics 365, we create a _Spotler Job_ with the operation **Start Automation**.
 
-Select the Customer (=Account/Contact) or a Lead for wich you want to start the Automation.
+Select the Customer (=Account/Contact) or a Lead for witch you want to start the Automation.
 
-Select the desired Automation you want to trigger. Keep in mind that the list contains both Automations (🚀) and Campaigns (📢)!
+Select the desired Automation you want to trigger. Keep in mind that the list contains both Automations (🚀) and [Campaigns](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#campaigns) (📢)!
 
 Now press **Save** to create the _Spotler Job_ and trigger the Automation to start.
 
@@ -96,7 +96,7 @@ We select the Customer or Lead and the Automation we want to stop. Press **Save*
 
 This will stop all the running automations for this specific Automation and Contact.
 
-### Stop one running automation
+### Stop a specific automation run
 
 If you only want to stop a specific run, you can use the _AutomationContactId_. The _AutomationContactId_ is stored in the _Spotler Job_ that triggered the Automation to start. No other parameters are needed, except for the _AutomationContactId_.
 
@@ -111,7 +111,7 @@ A Campagne needs to be created in Spotler. Add an External Trigger and give it a
 
 Don't forget to change the status of the Campagne to _Active_.
 
-Twice a day, Ccampaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
+Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
 
 ## Start Campaign
 
