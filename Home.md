@@ -1,8 +1,8 @@
 Welcome to the AutomateValue wiki: The place of our product manuals!
 
-# Spotler**Automate**
+# SpotlerAutomate
 
-SpotlerAutomate for Dynamics 365 is an integration tool to connect Dynamics 365 Sales with Spotler and sync data.
+Spotler**Automate** for Dynamics 365 is an integration tool to connect Dynamics 365 Sales with Spotler and sync data.
 
 In a typical marketing scenario, Dynamics 365 is used to manage the data of the customer and Spotler to send (commercial) mailings and/or newsletters to those customers. SpotlerAutomate ensures that, among other things, contact information is synchronized to Spotler.
 
