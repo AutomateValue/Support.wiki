@@ -12,3 +12,4 @@ In deze handleiding wordt stap voor stap de werking van de features van SpotlerA
 
 * [Contacten Synchroniseren](https://github.com/AutomateValue/Support/wiki/Contact-Sync)
 * [Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations)
+* [Spotler Jobs](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)
