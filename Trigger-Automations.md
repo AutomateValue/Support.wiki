@@ -38,7 +38,7 @@ It is possible to personalize messages that are sent by Automations with data fr
 
 To define which data can be added to a trigger, we add [Automation Fields to message(s)](https://helpcenter.spotler.nl/hc/en-us/articles/360012079993-Trigger-automations#h_01G7AM77R22TZSSNGRWCK6HPMB), like `[automationfield:invoiceEmail]`. When we do this, the automation field `invoiceEmail` will become available to add to the trigger.
 
-When we create a **Spotler Job** in Dynamics 365 and select the operation **Start Automation**, the Automation Fields will be prepopulated with all the possible fields and the expected type of the value (`STRING`, `URL` or `PRODUCTLIST`). The fields are separated with semicolons, but you can also use `Enter`s.
+When we create a **Spotler Job** in Dynamics 365 and select the operation **Start Automation**, the Automation Fields will be prepopulated with all the possible fields and the expected type of the value (`STRING`, `URL` or `PRODUCTLIST`). The fields are separated with semicolons and/or Enters.
 
 ![image](https://user-images.githubusercontent.com/8554104/211813194-a5e16af5-3328-4d84-a828-fb827ec827d5.png)
 
