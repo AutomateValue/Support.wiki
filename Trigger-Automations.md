@@ -30,7 +30,12 @@ In Spotler, under _Automation > Publisher_, you can see then number of the times
 
 When the Automation has been triggered, the _Spotler Job_ will be updated with the result. When successful the _Result Code_ will be `OK` and _AutomationContactId_ will have a value. This value represents the specific run that is started, which optionally can be used to stop the Automation. 
 
-![image](https://user-images.githubusercontent.com/8554104/211825559-90ecc5f6-23f5-4fdb-8046-c1d233300a66.png)
+![job-result](https://user-images.githubusercontent.com/8554104/211825559-90ecc5f6-23f5-4fdb-8046-c1d233300a66.png)
+
+Successful started Automations are also shown as post in the Timeline of the Contact, Lead or Account.
+
+![timeline-post](https://user-images.githubusercontent.com/8554104/212201208-38f7a7c3-9be5-4603-9581-ad38335f91a2.png)
+
 
 ### Automation Fields
 
