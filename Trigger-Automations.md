@@ -24,7 +24,7 @@ Now press **Save** to create the _Spotler Job_. This will trigger the Automation
 
 ![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
 
-In Spotler, under Automation > Publisher, you can see then number of the times the published Automation is triggered. From here it is also possible to see the [Report](https://helpcenter.spotler.nl/hc/en-us/articles/5498046682514-Report-Automation).
+In Spotler, under _Automation > Publisher_, you can see then number of the times the published Automation is triggered. From here it is also possible to see the [Report](https://helpcenter.spotler.nl/hc/en-us/articles/5498046682514-Report-Automation).
 
 ![image](https://user-images.githubusercontent.com/8554104/211821875-69e70955-7889-4abc-b5de-c3ac16d1287f.png)
 
@@ -82,13 +82,13 @@ crosssell={123,567,891}
 
 ## Stop Automation
 
-Sometimes we want to stop an already running Automation. For example, when a _'New Customer Journey'_-Automation is started, but the customer canceled the buy.
+Sometimes we want to stop an already running Automation. For example, when a _'New Customer Journey'_-Automation is started, but the customer canceled the purchase.
 
 We can stop an Automation in the same way we started an Automation, by creating a _Spotler Job_.
 
 Create a _Spotler Job_ with the operation **Stop Automation**.
 
-We select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_ and this triggers the Automation to stop.
+We select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_. This will trigger the Automation to stop.
 
 ![image](https://user-images.githubusercontent.com/8554104/211825263-5831e971-17a5-43de-ba3a-40f6a734d51d.png)
 
@@ -123,4 +123,16 @@ Now press **Save** to create the _Spotler Job_. This will trigger the Campaign t
 
 ![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
 
+In Spotler, under _Campaigns > Overview_, you can see then number of the times the Campaign is triggered.
+
+![image](https://user-images.githubusercontent.com/8554104/211957396-6b9c1479-e2e5-468c-9250-efe1f30399d2.png)
+
 ## Stop Campaign
+
+Sometimes we want to stop an already running Campaign. For example, when a _'New Customer Journey'_-Campaign is started, but the customer canceled the purchase.
+
+We can stop Campaign the same way we started a Campaign, by creating a _Spotler Job_.
+
+Create a _Spotler Job_ with the operation **Stop Automation**.
+
+We select the Customer or Lead and the Campaign we want to stop. Press **Save** to create the _Spotler Job_. This will trigger the Campaign to stop.
