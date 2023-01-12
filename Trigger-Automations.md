@@ -18,11 +18,11 @@ Twice a day, Automations will be synchronized to Dynamics 365. You can also refr
 
 To start an Automation from Dynamics 365, we create a _Spotler Job_ with the operation **Start Automation**.
 
-Select the Customer (=Account/Contact) or a Lead for witch you want to start the Automation.
+Select the Customer (=Account/Contact) or a Lead for which you want to start the Automation.
 
 Select the desired Automation you want to trigger. Keep in mind that the list contains both Automations (🚀) and [Campaigns](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#campaigns) (📢)!
 
-Now press **Save** to create the _Spotler Job_ and trigger the Automation to start.
+Now press **Save** to create the _Spotler Job_. This will trigger the Automation to start.
 
 ![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
 
@@ -107,7 +107,7 @@ If you only want to stop a specific run, you can use the _AutomationContactId_. 
 
 A Campagne needs to be created in Spotler. Add an External Trigger and give it a good name (this name will be visible in Dynamics 365). This will generate automatically a Campagne Code.
 
-![image](https://user-images.githubusercontent.com/8554104/211740729-59a2e8b4-51d5-42d9-8b7b-8ed7d4af5d8f.png)
+![image](https://user-images.githubusercontent.com/8554104/211952677-6c8f1208-ae21-4567-b01f-1721369d24a6.png)
 
 Don't forget to change the status of the Campagne to _Active_.
 
@@ -115,5 +115,14 @@ Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refres
 
 ## Start Campaign
 
+To start a Campaign from Dynamics 365, we create a _Spotler Job_ with the operation **Start Automation**.
+
+Select the Customer (=Account/Contact) or a Lead for which you want to start the Automation.
+
+Select the desired Campaign you want to trigger. Keep in mind that the list contains both [Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#automations) (🚀) and Campaigns (📢)!
+
+Now press **Save** to create the _Spotler Job_. This will trigger the Campaign to start.
+
+![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
 
 ## Stop Campaign
