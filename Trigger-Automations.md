@@ -10,11 +10,11 @@ An Automation needs to be created in Spotler. Add an External Trigger and give i
 
 ❗Don't forget to change the status of the Automaton to _Final_ and [publish it](https://helpcenter.spotler.nl/hc/en-us/articles/4407729601042-Publisher).
 
-💡Tip: Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations**.
+💡Tip: Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations**.
 
 ## Start Automation
 
-To start an Automation from Dynamics 365, we create a _Spotler Job_ with the operation **Start Automation**.
+To start an Automation from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Start Automation**.
 
 Select the Customer (=Account/Contact) or a Lead for which you want to start the Automation.
 
@@ -84,7 +84,7 @@ crosssell={123,567,891}
 
 Sometimes we want to stop an already running Automation. For example, when a _'New Customer Journey'_-Automation is started, but the customer canceled the purchase.
 
-We can stop an Automation in the same way we started an Automation, by creating a _Spotler Job_.
+We can stop an Automation in the same way we started an Automation, by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_.
 
 Create a _Spotler Job_ with the operation **Stop Automation**.
 
@@ -109,11 +109,11 @@ A Campagne needs to be created in Spotler. Add an External Trigger and give it a
 
 ❗Don't forget to change the status of the Campagne to _Active_.
 
-💡Tip: Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
+💡Tip: Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations.**
 
 ## Start Campaign
 
-To start a Campaign from Dynamics 365, we create a _Spotler Job_ with the operation **Start Automation**.
+To start a Campaign from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Start Automation**.
 
 Select the Customer (=Account/Contact) or a Lead for which you want to start the Automation.
 
@@ -131,7 +131,7 @@ In Spotler, under _Campaigns > Overview_, you can see then number of the times t
 
 Sometimes we want to stop an already running Campaign. For example, when a _'New Customer Journey'_-Campaign is started, but the customer canceled the purchase.
 
-We can stop Campaign the same way we started a Campaign, by creating a _Spotler Job_.
+We can stop Campaign the same way we started a Campaign, by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_.
 
 Create a _Spotler Job_ with the operation **Stop Automation**.
 
