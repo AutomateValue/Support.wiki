@@ -8,9 +8,9 @@ An Automation needs to be created in Spotler. Add an External Trigger and give i
 
 ![image](https://user-images.githubusercontent.com/8554104/211743745-ef325dca-332a-4b97-9ec9-42227ef4cf8b.png)
 
-Don't forget to change the status of the Automaton to _Final_ and [publish it](https://helpcenter.spotler.nl/hc/en-us/articles/4407729601042-Publisher).
+❗Don't forget to change the status of the Automaton to _Final_ and [publish it](https://helpcenter.spotler.nl/hc/en-us/articles/4407729601042-Publisher).
 
-Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations**.
+💡Tip: Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations**.
 
 ## Start Automation
 
@@ -107,9 +107,9 @@ A Campagne needs to be created in Spotler. Add an External Trigger and give it a
 
 ![image](https://user-images.githubusercontent.com/8554104/211952677-6c8f1208-ae21-4567-b01f-1721369d24a6.png)
 
-Don't forget to change the status of the Campagne to _Active_.
+❗Don't forget to change the status of the Campagne to _Active_.
 
-Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
+💡Tip: Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _Spotler Job_ with the operation **Refresh Automations.**
 
 ## Start Campaign
 
