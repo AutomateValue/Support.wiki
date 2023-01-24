@@ -27,16 +27,16 @@ TODO
 
 # Operations
 
-Every _Spotler Job_ needs to have an _operation_. An _operation _is the action that needs to be executed. The following operations are available.
+Every _Spotler Job_ needs to have an _operation_. An _operation_ is the action that needs to be executed. The following operations are available.
 
 Operation | Parameters | Description | Choice Value
 -- | -- | -- | --
 Sync Contact | <ul><li>Customer or Lead</li></ul> | Sync the selected Customer or Lead as _Contact_ to Spotler. | 480000006
 Sync List | <ul><li>Marketing List</li></ul> | Sync the selected Marketing List to as _Dynamic List_ in Spotler. | 480000000
-Add Contact to List | <ul><li>Marketing List</li><li>Customer or Lead</li></ul> | Add the selected Customer or Lead to _Dynamic List_ in Spotler. _Dynamic List_ must already exist for this to work. | 480000003
+Add Contact to List | <ul><li>Marketing List</li><li>Customer or Lead</li></ul> | Add the selected Customer or Lead to _Dynamic List_ in Spotler. _Dynamic List_ must already exist for this to work. 💡Tip: This is already run when you add a contact to a Marketing List. | 480000003
 [Start Automation](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#start-automation) | <ul><li>Customer or Lead</li><li>Automation</li><li>[Automation Fields](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#automation-fields) (optional)</li></ul> | For the selected Customer or Lead, start the Automation or Campaign in Spotler | 480000001
 [Stop Automation](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#stop-automation) | <ul><li>Customer or Lead</li><li>Automation</li>_or_<li>AutomationContactId</li></ul> | For the selected Customer or Lead, stop the Automation or Campaign in Spotler | 480000002
-Refresh Automations | None | Check the available Automations and Campaign in Spotler and update them in Dynamics 365, so that they can be selected for the _'Start/Stop Automation'_-operation | 480000004
-Purge Contact | <ul><li>Customer or Lead</li></ul> | For the selected Customer or Lead, clear out the Contact data in Spotler | 480000007
+Refresh Automations | None | Check the available Automations and Campaign in Spotler and update them in Dynamics 365, so that they can be selected for the _'Start/Stop Automation'_-operation. 💡Tip: Twice a day, Automations are already being synchronized to Dynamics 365. | 480000004
+Purge Contact | <ul><li>Customer or Lead</li></ul> | For the selected Customer or Lead, clear out the Contact data in Spotler. 💡Tip: When you delete a contact or make it inactive, this operation will already run. | 480000007
 
 
