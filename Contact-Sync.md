@@ -1,3 +1,5 @@
+# ENGLISH
+
 Met SpotlerAutomate worden nieuwe en gewijzigde Contacts in Microsoft D365 automatisch ook nieuwe en gewijzigde Contacts in Spotler. Dit geldt zowel voor klanten als voor leads. Als je een Contact verwijdert in Dynamics CRM, worden bij die Contact in Spotler alle permissies uitgezet zodat deze Contact niet meer gemaild wordt.
 
 ![image](https://user-images.githubusercontent.com/8554104/211318844-ab115cca-42bb-4034-94f5-d277b2898d0e.png)
