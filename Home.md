@@ -13,4 +13,4 @@ Go directly to:
 * [Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations)
 * [Spotler Jobs](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)
 
-You can change wiki language by adding `-locale` string to any visited page. For example, instead of visiting **[Home](https://github.com/AutomateValue/Support/wiki/Home)**, you can visit **[Home-nl-NL](https://github.com/AutomateValue/Support/wiki//Home-nl-NL)** that contains home page translated into Russian (if available). Languages that are localized by our community in 90% or more will also be available on our wiki sidebar (on the right) for easy access.
+You can change wiki language by adding `-locale` string to any visited page. For example, instead of visiting **[Home](https://github.com/AutomateValue/Support/wiki/Home)**, you can visit **[Home-nl-NL](https://github.com/AutomateValue/Support/wiki//Home-nl-NL)** that contains home page translated into Dutch (if available).
