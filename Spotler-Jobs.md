@@ -1,4 +1,4 @@
-# Introduction
+# Spotler Jobs
 
 Spotler Jobs (NL: Spotler Taken) are the core of the connector, SpotlerAutomate. They are being used to give a command to the connector to execute a task.
 

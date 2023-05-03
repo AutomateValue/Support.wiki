@@ -1,8 +1,15 @@
+# Trigger Automations
+
 Spotler has the [Automations module](https://helpcenter.spotler.nl/hc/en-us/articles/4403836193938-Introduction-Automations) and the older [Campaign module](https://helpcenter.spotler.nl/hc/en-us/articles/360034938254-Introduction-getting-started-with-campaigns). With these modules it is possible to send 1-on-1 mails based on certain changes, fully automated. In this way you can create full customer journeys.
 
 With SpotlerAutomate you can also trigger these Automations (and Campaigns) from within Dynamics 365. Consider, for example, a welcome process for new customers, an e-mail with a brochure or an automatic _'customer lifecycle campaign'_ that is relevant to the recipient.
 
-# Automations
+* **[Automations](#automations)**
+* **[Campaigns](#campaigns)**
+
+---
+
+## Automations
 
 An Automation needs to be created in Spotler. Add an External Trigger and give it a good label (this label will be visible in Dynamics 365). This will automatically generate a Code.
 
@@ -12,7 +19,7 @@ An Automation needs to be created in Spotler. Add an External Trigger and give i
 
 💡Tip: Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations**.
 
-## Start Automation
+### Start Automation
 
 To start an Automation from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Start Automation**.
 
@@ -36,8 +43,7 @@ Successful started Automations are also shown as post in the Timeline of the Con
 
 ![timeline-post](https://user-images.githubusercontent.com/8554104/212201208-38f7a7c3-9be5-4603-9581-ad38335f91a2.png)
 
-
-### Automation Fields
+#### Automation Fields
 
 It is possible to personalize messages that are sent by Automations with data from Dynamics 365. This data can be added when we trigger an automation, and therefore doesn't need to be known to Spotler beforehand.
 
@@ -49,27 +55,27 @@ When we create a **Spotler Job** in Dynamics 365 and select the operation **Star
 
 We need to replace the type hint with the actual data we want to pass to the Automation. Leave it blank or remove the _Automation Field_, if you don't want to pass a value. The following examples are all valid:
 
-```
+```text
 invoiceEmail=invoice@company.com;invoiceCode=;invoiceVatNumber=NL123456
 ```
 
-```
+```text
 invoiceEmail=invoice@company.com;invoiceVatNumber=NL123456
 ```
 
-```
+```text
 invoiceEmail=invoice@company.com;
 invoiceCode=;
 invoiceVatNumber=NL123456
 ```
 
-```
+```text
 invoiceEmail=invoice@company.com
 invoiceCode=
 invoiceVatNumber=NL123456
 ```
 
-```
+```text
 invoiceEmail=invoice@company.com
 invoiceVatNumber=NL123456
 ```
@@ -77,15 +83,18 @@ invoiceVatNumber=NL123456
 When the type hint is a `PRODUCTLIST`, we can add more than one value to the Automation Field. They need to be placed in curly brackets, separated by commas (like `{<STRING>,<STRING>,<STRING>,etc}`).
 
 So:
-```
+
+```text
 crosssell={<PRODUCTLIST>}
 ```
+
 Becomes:
-```
+
+```text
 crosssell={123,567,891}
 ```
 
-## Stop Automation
+### Stop Automation
 
 Sometimes we want to stop an already running Automation. For example, when a _'New Customer Journey'_-Automation is started, but the customer canceled the purchase.
 
@@ -99,14 +108,15 @@ We select the Customer or Lead and the Automation we want to stop. Press **Save*
 
 This will stop all the running automations for this specific Automation and Contact.
 
-### Stop a specific run
+#### Stop a specific run
 
 If you only want to stop a specific run, you can use the _AutomationContactId_. The _AutomationContactId_ is stored in the _Spotler Job_ that triggered the Automation to start. No other parameters are needed, except for the _AutomationContactId_.
 
 ![image](https://user-images.githubusercontent.com/8554104/211827793-f4526d83-d1ad-446c-8d02-4aa45318a323.png)
 
+---
 
-# Campaigns
+## Campaigns
 
 A Campagne needs to be created in Spotler. Add an External Trigger and give it a good name (this name will be visible in Dynamics 365). This will generate automatically a Campagne Code.
 
@@ -116,7 +126,7 @@ A Campagne needs to be created in Spotler. Add an External Trigger and give it a
 
 💡Tip: Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations.**
 
-## Start Campaign
+### Start Campaign
 
 To start a Campaign from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Start Automation**.
 
@@ -132,7 +142,7 @@ In Spotler, under _Campaigns > Overview_, you can see then number of the times t
 
 ![image](https://user-images.githubusercontent.com/8554104/211957396-6b9c1479-e2e5-468c-9250-efe1f30399d2.png)
 
-## Stop Campaign
+### Stop Campaign
 
 Sometimes we want to stop an already running Campaign. For example, when a _'New Customer Journey'_-Campaign is started, but the customer canceled the purchase.
 

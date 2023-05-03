@@ -1,8 +1,8 @@
-# DUTCH
+# Home
 
 Welcome to the AutomateValue wiki: The place of our product manuals!
 
-# SpotlerAutomate
+## SpotlerAutomate
 
 Spotler**Automate** for Dynamics 365 is an integration tool to connect Dynamics 365 Sales with Spotler and sync data.
 
