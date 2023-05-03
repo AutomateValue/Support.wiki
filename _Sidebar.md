@@ -5,11 +5,14 @@
 
 ## 👨‍🎓️ Main
 
-- **[Home](https://github.com/AutomateValue/Support/wiki/Home)**
-- **[Contact Sync](https://github.com/AutomateValue/Support/wiki/Contact-Sync)**
-- **[Marketing List Sync](https://github.com/AutomateValue/Support/wiki/Marketing-List-Sync)**
-- **[Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations)**
+### [Home](https://github.com/AutomateValue/Support/wiki/Home)
+
+### [Contact Sync](https://github.com/AutomateValue/Support/wiki/Contact-Sync)
+
+### [Marketing List Sync](https://github.com/AutomateValue/Support/wiki/Marketing-List-Sync)
+
+### [Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations)
 
 ## 🧙 Advanced
 
-- **[Spotler Jobs](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)**
+### [Spotler Jobs](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)
