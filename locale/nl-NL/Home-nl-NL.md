@@ -1,14 +1,14 @@
 # Home
 
-Welcome to the AutomateValue wiki: The place of our product manuals!
+Welkom bij de AutomateValue-wiki: de plek voor onze producthandleidingen!
 
 ## SpotlerAutomate
 
-Spotler**Automate** for Dynamics 365 is an integration tool to connect Dynamics 365 Sales with Spotler and sync data.
+Spotler**Automate** voor Dynamics 365 is een integratietool om Dynamics 365 Sales te verbinden met Spotler en gegevens te synchroniseren.
 
-In a typical marketing scenario, Dynamics 365 is used to manage the data of the customer and Spotler to send (commercial) mailings and/or newsletters to those customers. SpotlerAutomate ensures that, among other things, contact information is synchronized to Spotler.
+In een typisch marketingscenario wordt Dynamics 365 gebruikt om de gegevens van de klant te beheren en Spotler om (commerciële) mailings en/of nieuwsbrieven naar die klanten te sturen. SpotlerAutomate zorgt ervoor dat onder andere de contactgegevens worden gesynchroniseerd met Spotler.
 
-Go directly to:
+Ga direct naar:
 
 * [Contact Sync](https://github.com/AutomateValue/Support/wiki/Contact-Sync-nl-NL)
 * [Marketing List Sync](https://github.com/AutomateValue/Support/wiki/Marketing-List-Sync-nl-NL)

@@ -126,7 +126,7 @@ A Campagne needs to be created in Spotler. Add an External Trigger and give it a
 
 ❗Don't forget to change the status of the Campagne to _Active_.
 
-💡Tip: Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations.**
+💡Tip: Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations**.
 
 ### Start Campaign
 

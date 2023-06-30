@@ -1,59 +1,59 @@
 # Trigger Automations
 
-Spotler heeft de [Automations module](https://helpcenter.spotler.nl/hc/en-us/articles/4403836193938-Introduction-Automations) en de oudere [Campaign module](https://helpcenter.spotler.nl/hc/en-us/articles/360034938254-Introduction-getting-started-with-campaigns). Met deze modules is het mogelijk om op basis van bepaalde wijzigingen 1-op-1 mails te versturen, volledig geautomatiseerd. Op deze manier kun je volledige customer journeys creëren.
+Spotler heeft de [module Automations](https://helpcenter.spotler.nl/hc/nl/articles/4403836193938-Introductie-Automatiseringen) en de oudere [module Campagne](https://helpcenter.spotler.nl/hc/nl/articles/360034938254-Introductie-starten-met-campagnes). Met deze modules is het mogelijk om volledig geautomatiseerde e-mails te verzenden op basis van bepaalde veranderingen. Op deze manier kun je volledige klanttrajecten creëren.
 
-Met SpotlerAutomate kunt u deze automatiseringen (en campagnes) ook activeren vanuit Dynamics 365. Denk bijvoorbeeld aan een welkomstproces voor nieuwe klanten, een e-mail met een brochure of een automatische 'customer lifecycle campaign' die relevant is voor de ontvanger.
+Met SpotlerAutomate kun je deze Automatiseringen (en Campagnes) ook starten vanuit Dynamics 365. Denk bijvoorbeeld aan een welkomstproces voor nieuwe klanten, een e-mail met een brochure of een automatische _'klantlevenscycluscampagne'_ die relevant is voor de ontvanger.
 
 * **[Automations](#automations)**
-* **[Campaigns](#campaigns)**
+* **[Campagnes](#campagnes)**
 
 ---
 
 ## Automations
 
-Er moet een Automationg worden gemaakt in Spotler. Voeg een externe trigger toe en geef deze een goed label (dit label is zichtbaar in Dynamics 365). Hiermee wordt automatisch een code gegenereerd.
+Een Automatisering moet worden aangemaakt in Spotler. Voeg een Externe Trigger toe en geef deze een goede naam (deze naam is zichtbaar in Dynamics 365). Hierdoor wordt automatisch een code gegenereerd.
 
 ![image](https://user-images.githubusercontent.com/8554104/211743745-ef325dca-332a-4b97-9ec9-42227ef4cf8b.png)
 
-❗Don't forget to change the status of the Automaton to _Final_ and [publish it](https://helpcenter.spotler.nl/hc/en-us/articles/4407729601042-Publisher).
+❗Vergeet niet om de status van de Automatisering te wijzigen naar _Definitief_ en [publiceer deze](https://helpcenter.spotler.nl/hc/nl/articles/4407729601042-Publisher).
 
-💡Tip: Twice a day, Automations will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations**.
+💡Tip: Tweemaal per dag worden Automatiseringen gesynchroniseerd met Dynamics 365. Je kunt dit ook zelf vernieuwen door een _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ aan te maken met de bewerking **Automatiseringen vernieuwen**.
 
 ### Start Automation
 
-To start an Automation from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Start Automation**.
+Om een Automatisering te starten vanuit Dynamics 365, maken we een _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ aan met de bewerking **Start Automatisering**.
 
-Select the Customer (=Account/Contact) or a Lead for which you want to start the Automation.
+Selecteer de Klant (=Account/Contact) of een Lead waarvoor je de Automatisering wilt starten.
 
-Select the desired Automation you want to trigger. Keep in mind that the list contains both Automations (🚀) and [Campaigns](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#campaigns) (📢)!
+Selecteer de gewenste Automatisering die je wilt activeren. Houd er rekening mee dat de lijst zowel Automatiseringen (🚀) als [Campagnes](https://github.com/AutomateValue/Support/wiki/Trigger-Automations-nl-NL#campagnes) (📢) bevat!
 
-Now press **Save** to create the _Spotler Job_. This will trigger the Automation to start.
+Druk nu op **Opslaan** om de _Spotler Job_ aan te maken. Hierdoor wordt de Automatisering gestart.
 
 ![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
 
-In Spotler, under _Automation > Publisher_, you can see then number of the times the published Automation is triggered. From here it is also possible to see the [Report](https://helpcenter.spotler.nl/hc/en-us/articles/5498046682514-Report-Automation).
+In Spotler, onder _Automatisering > Publisher_, kun je het aantal keren zien dat de gepubliceerde Automatisering is geactiveerd. Vanuit hier is het ook mogelijk om het [Rapport](https://helpcenter.spotler.nl/hc/nl/articles/5498046682514-Rapportage-automation) in te zien.
 
 ![image](https://user-images.githubusercontent.com/8554104/211821875-69e70955-7889-4abc-b5de-c3ac16d1287f.png)
 
-When the Automation has been triggered, the _Spotler Job_ will be updated with the result. When successful the _Result Code_ will be `OK` and _AutomationContactId_ will have a value. This value represents the specific run that is started, which optionally can be used to stop the Automation. 
+Wanneer een Automatisering wordt geactiveerd, zal de _Spotler Job_ worden bijgewerkt met het resultaat. Indien succesvol dan is _Result Code_ `OK` en heeft _AutomationContactId_ een waarde. Deze waarde is de id voor een specifieke run die gestart is, in die optional gebruikt kan worden om deze run van de Automation te stoppen.
 
 ![job-result](https://user-images.githubusercontent.com/8554104/211825559-90ecc5f6-23f5-4fdb-8046-c1d233300a66.png)
 
-Successful started Automations are also shown as post in the Timeline of the Contact, Lead or Account.
+Succesvolle Automatiseringen worden als berichten getoond in de tijdlijn van de Klant/Lead/Account.
 
 ![timeline-post](https://user-images.githubusercontent.com/8554104/212201208-38f7a7c3-9be5-4603-9581-ad38335f91a2.png)
 
-#### Automation Fields
+#### Automatiseringsvelden
 
-It is possible to personalize messages that are sent by Automations with data from Dynamics 365. This data can be added when we trigger an automation, and therefore doesn't need to be known to Spotler beforehand.
+Het is mogelijk om berichten die worden verzonden via Automatiseringen te personaliseren met gegevens uit Dynamics 365. Deze gegevens kunnen worden toegevoegd wanneer we een automatisering triggeren, en hoeven daarom niet vooraf bekend te zijn bij Spotler.
 
-To define which data can be added to a trigger, we add [Automation Fields to message(s)](https://helpcenter.spotler.nl/hc/en-us/articles/360012079993-Trigger-automations#h_01G7AM77R22TZSSNGRWCK6HPMB), like `[automationfield:invoiceEmail]`. When we do this, the automation field `invoiceEmail` will become available to add to the trigger.
+Om te definiëren welke gegevens kunnen worden toegevoegd aan een trigger, voegen we [Automatiseringsvelden toe aan berichten](https://helpcenter.spotler.nl/hc/nl/articles/360012079993-Trigger-automatiseringen#h_01FZTD9JVRE58KPHRG5TJ9AK67), zoals `[automatiseringsveld:factuurEmail]`. Wanneer we dit doen, wordt het automatiseringsveld `factuurEmail` beschikbaar om aan de trigger toe te voegen.
 
-When we create a **Spotler Job** in Dynamics 365 and select the operation **Start Automation**, the Automation Fields will be prepopulated with all the possible fields and the expected type of the value (`STRING`, `URL` or `PRODUCTLIST`). The fields are separated with semicolons and/or Enters.
+Wanneer we een **Spotler Job** aanmaken in Dynamics 365 en de bewerking **Start Automation** selecteren, worden de Automatiseringsvelden automatisch vooraf ingevuld met alle mogelijke velden en het verwachte gegevenstype (`STRING`, `URL` of `PRODUCTLIST`). De velden worden gescheiden door puntkomma's en/of Enters.
 
 ![image](https://user-images.githubusercontent.com/8554104/211813194-a5e16af5-3328-4d84-a828-fb827ec827d5.png)
 
-We need to replace the type hint with the actual data we want to pass to the Automation. Leave it blank or remove the _Automation Field_, if you don't want to pass a value. The following examples are all valid:
+We moeten de typehint vervangen door de werkelijke gegevens die we aan de Automatisering willen doorgeven. Laat het leeg of verwijder het _Automatiseringsveld_ als je geen waarde wilt doorgeven. De volgende voorbeelden zijn allemaal geldig:
 
 ```text
 invoiceEmail=invoice@company.com;invoiceCode=;invoiceVatNumber=NL123456
@@ -80,15 +80,16 @@ invoiceEmail=invoice@company.com
 invoiceVatNumber=NL123456
 ```
 
-When the type hint is a `PRODUCTLIST`, we can add more than one value to the Automation Field. They need to be placed in curly brackets, separated by commas (like `{<STRING>,<STRING>,<STRING>,etc}`).
+Wanneer de typehint `PRODUCTLIST` is, dan kunnen we meer dan één waarde toevoegen aan de Automatiseringsveld. Ze moeten tussen 
+accolades geplaats worden, opgedeeld door komma's (bijv. `{<STRING>,<STRING>,<STRING>,etc}`).
 
-So:
+Dus:
 
 ```text
 crosssell={<PRODUCTLIST>}
 ```
 
-Becomes:
+Wordt:
 
 ```text
 crosssell={123,567,891}
@@ -96,58 +97,60 @@ crosssell={123,567,891}
 
 ### Stop Automation
 
-Sometimes we want to stop an already running Automation. For example, when a _'New Customer Journey'_-Automation is started, but the customer canceled the purchase.
+Soms willen we een reeds lopende automatisering stoppen. Bijvoorbeeld wanneer een _'Nieuwe Klantreis'_-automatisering is gestart, maar de klant de aankoop heeft geannuleerd.
 
-We can stop an Automation in the same way we started an Automation, by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_.
+We kunnen een automatisering stoppen op dezelfde manier als we een automatisering starten, door het maken van een _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_.
 
-Create a _Spotler Job_ with the operation **Stop Automation**.
+Maak een _Spotler Job_ aan met de bewerking **Stop Automation**.
 
-We select the Customer or Lead and the Automation we want to stop. Press **Save** to create the _Spotler Job_. This will trigger the Automation to stop.
+Selecteer de Klant of Lead en de Automation die we willen stoppen. Druk op **Opslaan** om de _Spotler Job_ aan te maken. Dit zal de Automation stoppen.
 
 ![image](https://user-images.githubusercontent.com/8554104/211825263-5831e971-17a5-43de-ba3a-40f6a734d51d.png)
 
-This will stop all the running automations for this specific Automation and Contact.
+Dit zal alle lopende automatiseringen stoppen voor deze specifieke automatisering en contact.
 
-#### Stop a specific run
+#### Stoppen van een specifieke run
 
-If you only want to stop a specific run, you can use the _AutomationContactId_. The _AutomationContactId_ is stored in the _Spotler Job_ that triggered the Automation to start. No other parameters are needed, except for the _AutomationContactId_.
+Als je alleen een specifieke run wilt stoppen, kun je de _AutomationContactId_ gebruiken. De _AutomationContactId_ wordt opgeslagen in de _Spotler Job_ die de automatisering heeft gestart. Er zijn geen andere parameters nodig, behalve de _AutomationContactId_.
+
+Je kunt meerdere _AutomationContactId_'s specificeren door ze te scheiden met een komma.
 
 ![image](https://user-images.githubusercontent.com/8554104/211827793-f4526d83-d1ad-446c-8d02-4aa45318a323.png)
 
 ---
 
-## Campaigns
+## Campagnes
 
-A Campagne needs to be created in Spotler. Add an External Trigger and give it a good name (this name will be visible in Dynamics 365). This will generate automatically a Campagne Code.
+Er moet een campagne worden aangemaakt in Spotler. Voeg een externe trigger toe en geef deze een goede naam (deze naam zal zichtbaar zijn in Dynamics 365). Dit zal automatisch een campagnecode genereren.
 
 ![image](https://user-images.githubusercontent.com/8554104/211952677-6c8f1208-ae21-4567-b01f-1721369d24a6.png)
 
-❗Don't forget to change the status of the Campagne to _Active_.
+❗Vergeet niet om de status van de campagne te wijzigen naar _Actief_.
 
-💡Tip: Twice a day, Campaigns will be synchronized to Dynamics 365. You can also refresh this yourself by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Refresh Automations.**
+💡Tip: Twee keer per dag worden campagnes gesynchroniseerd met Dynamics 365. Je kunt dit ook zelf vernieuwen door een _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ te maken met de bewerking **Refresh Automations**.
 
-### Start Campaign
+### Start campagne
 
-To start a Campaign from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Start Automation**.
+Om een campagne vanuit Dynamics 365 te starten, maken we een _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ aan met de bewerking **Start Automation**.
 
-Select the Customer (=Account/Contact) or a Lead for which you want to start the Automation.
+Selecteer de klant (= Account/Contactpersoon) of een lead waarvoor je de automatisering wilt starten.
 
-Select the desired Campaign you want to trigger. Keep in mind that the list contains both [Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#automations) (🚀) and Campaigns (📢)!
+Selecteer de gewenste campagne die je wilt triggeren. Houd er rekening mee dat de lijst zowel [Automatiseringen](https://github.com/AutomateValue/Support/wiki/Trigger-Automations-nl-NL#automations) (🚀) als campagnes (📢) bevat!
 
-Now press **Save** to create the _Spotler Job_. This will trigger the Campaign to start.
+Druk nu op **Opslaan** om de _Spotler Job_ aan te maken. Dit zal de campagne starten.
 
 ![image](https://user-images.githubusercontent.com/8554104/211819293-873643f6-9195-4077-aaa8-f6c1cbde1e4a.png)
 
-In Spotler, under _Campaigns > Overview_, you can see then number of the times the Campaign is triggered.
+In Spotler, onder _Campagnes > Overzicht_, kun je het aantal keren zien dat de campagne is getriggerd.
 
 ![image](https://user-images.githubusercontent.com/8554104/211957396-6b9c1479-e2e5-468c-9250-efe1f30399d2.png)
 
-### Stop Campaign
+### Stop campagne
 
-Sometimes we want to stop an already running Campaign. For example, when a _'New Customer Journey'_-Campaign is started, but the customer canceled the purchase.
+Soms willen we een al lopende campagne stoppen. Bijvoorbeeld wanneer een _'Nieuwe klantreis'-campagne_ is gestart, maar de klant de aankoop heeft geannuleerd.
 
-We can stop Campaign the same way we started a Campaign, by creating a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_.
+We kunnen de campagne op dezelfde manier stoppen als we hem hebben gestart, door een _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ aan te maken.
 
-Create a _Spotler Job_ with the operation **Stop Automation**.
+Maak een _Spotler Job_ aan met de bewerking **Stop Automation**.
 
-We select the Customer or Lead and the Campaign we want to stop. Press **Save** to create the _Spotler Job_. This will trigger the Campaign to stop.
+Selecteer de klant of lead en de campagne die je wilt stoppen. Druk op **Opslaan** om de _Spotler Job_ aan te maken. Dit zal de campagne stoppen.
