@@ -16,3 +16,5 @@
 ## 🧙 Advanced
 
 ### [Spotler Jobs](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)
+
+### [Customizations](https://github.com/AutomateValue/Support/wiki/Customizations-nl-NL)
