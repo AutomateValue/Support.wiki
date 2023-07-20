@@ -10,5 +10,5 @@ Explain:
   - Bulk Email field
   - Subgrid Permissions
 - Connection using Endpoint and how to edit this with Plugin Registration Tool
-- Possible JavaSscript
+- Possible JavaScript
 - Monitoring Dashboard

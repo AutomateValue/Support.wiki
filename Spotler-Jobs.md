@@ -18,7 +18,7 @@ By clicking on Spotler Jobs a list will open with all the related Spotler Jobs w
 
 ![image](https://user-images.githubusercontent.com/8554104/212005162-b5d6dc7b-9726-4051-94e1-0c30bada5644.png)
 
-By clicking on the name of the Spotler Job (or double clicking the row) it will open and details about the handeling are shown.
+By clicking on the name of the Spotler Job (or double clicking the row) it will open and details about the processing are shown.
 
 ![image](https://user-images.githubusercontent.com/8554104/212005624-572f741d-c6f4-4204-a5db-954da459ad08.png)
 

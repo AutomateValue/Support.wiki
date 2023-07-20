@@ -106,7 +106,7 @@ We select the Customer or Lead and the Automation we want to stop. Press **Save*
 
 ![image](https://user-images.githubusercontent.com/8554104/211825263-5831e971-17a5-43de-ba3a-40f6a734d51d.png)
 
-This will stop all the running automations for this specific Automation and Contact.
+This will stop all the running automation's for this specific Automation and Contact.
 
 #### Stop a specific run
 
