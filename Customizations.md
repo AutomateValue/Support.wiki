@@ -12,3 +12,4 @@ Explain:
 - Connection using Endpoint and how to edit this with Plugin Registration Tool
 - Possible JavaScript
 - Monitoring Dashboard
+- Possible settings in connector

@@ -34,7 +34,7 @@ In a Campaign you can see the following information about the mailing:
 | # Sent                  | dh_SentCount            | Whole Number    | Total number of emails sent |
 | # Hard Bounces          | dh_HardBounceCount      | Whole Number    | Number of unique recipients whose email address generated a hard bounce |
 | # Soft Bounces          | dh_SoftBounceCount      | Whole Number    | Number of unique recipients whose email address generated a soft bounce |
-| # Bounces               | dh_BounceCount          | Whole Number 🔢 | Number of unique recipients whose email address generated a hard or soft bounce |
+| # Total Bounces         | dh_BounceCount          | Whole Number 🔢 | Number of unique recipients whose email address generated a hard or soft bounce |
 | # Successful Deliveries | dh_DeliveryCount        | Whole Number    | Number of emails that were delivered to recipients’ inboxes, calculated by subtracting hard and soft bounces from the total number of emails sent |
 | # Opens                 | dh_OpenCount            | Whole Number    | Number of unique recipients who opened the email. An email is considered opened if the measuring pixel is downloaded or if a trackable link is clicked. |
 | # Rendered Opens        | dh_RenderedOpenCount    | Whole Number    | Number of unique recipients who have downloaded the measuring pixel in the email. Clicked links are not counted. |
