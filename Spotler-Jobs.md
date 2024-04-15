@@ -2,7 +2,7 @@
 
 Spotler Jobs (NL: Spotler Taken) are the core of the connector, SpotlerAutomate. They are being used to give a command to the connector to execute a task.
 
-The connector uses Jobs to perform tasks, but you can also create them. You can create Jobs manual, but you can also use them to customize and extend Dynamics 365.
+The connector uses Jobs to execute operations in Spotler, but you can also create them yourself. You can create Jobs manual in the UI, but also create them in Processes or Workflows/(Cloud)Flows to customize and extend Dynamics 365.
 
 You can use Spotler Jobs in Workflows, Business Process Flows, Power Automate and Plugins to fully automate actions in Spotler.
 
@@ -24,9 +24,15 @@ By clicking on the name of the Spotler Job (or double clicking the row) it will 
 
 ## Create Spotler Job
 
-TODO
+At the same place where you can [view the Spotler Jobs](#view-spotler-jobs), you can also create a new Spotler Job.
 
-## Operations
+Press **+ New Spotler Job** to create a new Spotler Job.
+
+This will open the form to create a new Spotler Job. You can select the [operation](#operations) you want to execute and the parameters for the operation.
+
+Press **Save** or **Save & Close** to create the _Spotler Job_. This will trigger the Job to start executing.
+
+### Operations
 
 Every _Spotler Job_ needs to have an _operation_. An _operation_ is the action that needs to be executed. The following operations are available.
 
@@ -39,3 +45,5 @@ Every _Spotler Job_ needs to have an _operation_. An _operation_ is the action t
 | [Stop Automation](https://github.com/AutomateValue/Support/wiki/Trigger-Automations#stop-automation)   | <ul><li>Customer or Lead</li><li>Automation</li>_or_<li>AutomationContactId</li></ul>                                                                                             | For the selected Customer or Lead, stop the Automation or Campaign in Spotler                                                                                                                                                                                | 480000002    |
 | Refresh Automations                                                                                    | None                                                                                                                                                                              | Check the available Automations and Campaign in Spotler and update them in Dynamics 365, so that they can be selected for the _'Start/Stop Automation'_-operation. <br/><br/>💡Tip: Twice a day, Automations are already being synchronized to Dynamics 365. | 480000004    |
 | Purge Contact                                                                                          | <ul><li>Customer or Lead</li></ul>                                                                                                                                                | For the selected Customer or Lead, clear out the Contact data in Spotler. <br/><br/>💡Tip: When you delete a contact or make it inactive, this operation will already run.                                                                                   | 480000007    |
+| Deactivate Contact                                                                                          | <ul><li>Customer or Lead</li></ul>                                                                                                                                                 | For the selected Customer or Lead, make the Contact in Spotler inactive. <br/><br/> ⚠️ Warning: You can <strong>not</strong> re-active it again!                                          | 480000005    |
+| Anonymize Contact                                                                                          | <ul><li>Customer or Lead</li></ul>                                                                                                                                                | For the selected Customer or Lead, anonymize the Contact in Spotler.                                                                                   | 480000008    |
