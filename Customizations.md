@@ -17,10 +17,13 @@ Explain:
 ## Auto populating Permissions for new Accounts/Contacts/Leads
 
 When a new Account, Contact or Lead is created in CRM a background process will create Spotler Permissions (1-2sec). Which Permissions will be created can be configured in two Environment Variables:
-Spotler Permissions (dh_spotlerpermissions)
+1. Spotler Permissions (dh_spotlerpermissions)
 Holds a semicolon (;) separated string with the Permissions that will be created. Make sure these are equal to what is configurated in Spotler. For example: Newsletter;ProductInfo
-Spotler Permissions Enabled By Default (dh_spotlerpermissionsenabledbydefault)
+2. Spotler Permissions Enabled By Default (dh_spotlerpermissionsenabledbydefault)
 Holds a semicolon (;) separated string with the Permissions that will be Enabled (opt-in) by default. If you don't want to enable any permission then give it the value ;.
+
+![image](https://github.com/AutomateValue/Support/assets/8554104/e42f4e93-e65f-4d43-b877-c755775a49e3)
+
 
 ## Populating Permissions for existing Accounts/Contacts/Leads
 
