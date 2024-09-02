@@ -22,20 +22,14 @@ Marketing List In Dynamics 365:
 
 List In Spotler:
 
-- **Dynamic list** in Spotler is also a list that is automatically updated based on a set of criteria on a contact in Spotler. For example, a dynamic list can be created to include all contacts that have a certain job title. This list will automatically update when a contact is added or changed in Spotler. Keep in mind that these criteria can only be based on contact data that is in Spotler. Also when you syncronize a Marketing List from Dynamics 365 to Spotler, the list will be a Dynamic list in Spotler. It has the :database: icon behind it's name and can't be edit.
+- **Dynamic list** in Spotler is also a list that is automatically updated based on a set of criteria on a contact in Spotler. For example, a dynamic list can be created to include all contacts that have a certain job title. This list will automatically update when a contact is added or changed in Spotler. Keep in mind that these criteria can only be based on contact data that is in Spotler.
+> When you syncronize a Marketing List from Dynamics 365 to Spotler, it will appear as a Dynamic list in Spotler. It has the :database: icon behind it's name and can't be edit.
 
-- **Static list** in Spotler is a list that is being created when importing contacts manually in Spotler, for examle using a CSV file. This list will not automatically update when a contact is added or removed from the system. You need to manually do the import again to update the contacts on this list.
-
-
-
-
-You can also [manual importing contacts](https://helpcenter.spotler.nl/hc/en-us/articles/360008341354-Import), outside of SpotlerAutomate. This will end up as a Static list in Spotler.
+- **Static list** in Spotler is a list that is being created when importing contacts manually in Spotler. For more info see [manual importing contacts](https://helpcenter.spotler.nl/hc/en-us/articles/360008341354-Import), outside of SpotlerAutomate.
 
 ## Create Marketing List
 
 To create a Marketing List in Dynamics 365, see the following link: [Create Marketing List](https://learn.microsoft.com/en-us/dynamics365/sales/create-marketing-list-using-app-marketing-sales)
-
-
 
 ## Sync Marketing List
 
