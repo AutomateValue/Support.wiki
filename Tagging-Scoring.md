@@ -25,11 +25,11 @@ Now press **Save** to create the _Spotler Job_. This will add the tag to the con
 
 💡Tip: You can also just add a Tag to Spotler by leaving the Customer (=Account/Contact) or a Lead blank.
 
-![image](https://github.com/user-attachments/assets/049239e1-e658-4a86-b1c4-168b94494d7a)
+![image](https://github.com/user-attachments/assets/c11cd14c-b68b-4161-bfff-3598bf07fc9a)
 
 ### Remove Tag
 
-To remove a Tag from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Remove Tag**.
+To remove a Tag from Dynamics 365, we create a [Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Remove Tag**.
 
 Select the Customer (=Account/Contact) or a Lead for which you want to remove the tag.
 
@@ -56,6 +56,8 @@ Fill in the tag for which you want to set the score for. If a tag doesn't exist 
 Fill in the score you want to set the tag to. This needs to be a number, which can also be negative.
 
 Now press **Save** to create the _Spotler Job_. This will update the tag with the specified score for the contact in Spotler.
+
+![image](https://github.com/user-attachments/assets/08027e56-9c10-41e8-9007-a943f8908d2f)
 
 ### Increase Score (+)
 
