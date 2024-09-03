@@ -13,6 +13,8 @@
 
 ### [Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations-nl-NL)
 
+### [Tags en Scores](https://github.com/AutomateValue/Support/wiki/Tagging-Scoring-nl-NL)
+
 ## 🧙 Advanced
 
 ### [Spotler Jobs](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)
