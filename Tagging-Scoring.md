@@ -25,6 +25,8 @@ Now press **Save** to create the _Spotler Job_. This will add the tag to the con
 
 💡Tip: You can also just add a Tag to Spotler by leaving the Customer (=Account/Contact) or a Lead blank.
 
+![image](https://github.com/user-attachments/assets/049239e1-e658-4a86-b1c4-168b94494d7a)
+
 ### Remove Tag
 
 To remove a Tag from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Remove Tag**.
