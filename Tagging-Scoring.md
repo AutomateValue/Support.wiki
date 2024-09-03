@@ -17,9 +17,7 @@ To add a Tag from Dynamics 365, we create a _[Spotler Job](https://github.com/Au
 
 Select the Customer (=Account/Contact) or a Lead for which you want to add the tag.
 
-Fill in the tag you want to add. You can add multiple tags at once by separating them with a comma or a semicolon.
-
-If a tag doesn't exist in Spotler yet, it will be created automatically.
+Fill in the tag you want to add. If a tag doesn't exist in Spotler yet, it will be created automatically.
 
 Now press **Save** to create the _Spotler Job_. This will add the tag to the contact in Spotler.
 
