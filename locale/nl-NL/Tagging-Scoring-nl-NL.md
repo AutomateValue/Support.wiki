@@ -1,6 +1,6 @@
 # Tagging & Scoring
 
-Spotler supports [Tagging & Scoring](https://helpcenter.spotler.nl/hc/en-us/articles/7152832744850-Introduction-Tagging-Scoring). You can use this to segment your contacts and to determine the value of your contacts. This way you can send more targeted and relevant messages to your contacts.
+Spotler supports [Tagging & Scoring](https://helpcenter.spotler.nl/hc/nl/articles/7152832744850-Introductie-Tagging-en-scoring). You can use this to segment your contacts and to determine the value of your contacts. This way you can send more targeted and relevant messages to your contacts.
 
 * **[Tagging contacts](#tagging-contacts)**
 * **[Scoring contacts](#scoring-contacts)**
