@@ -13,7 +13,7 @@ Tags can be set yourself and can be applied for all kinds of reasons. Usually th
 
 ### Add Tag
 
-To add a Tag from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Add Tag**.
+To add a Tag from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ with the operation **Add Tag**.
 
 Select the Customer (=Account/Contact) or a Lead for which you want to add the tag.
 
@@ -25,9 +25,11 @@ Now press **Save** to create the _Spotler Job_. This will add the tag to the con
 
 💡Tip: You can also just add a Tag to Spotler by leaving the Customer (=Account/Contact) or a Lead blank.
 
+![image](https://github.com/user-attachments/assets/c11cd14c-b68b-4161-bfff-3598bf07fc9a)
+
 ### Remove Tag
 
-To remove a Tag from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Remove Tag**.
+To remove a Tag from Dynamics 365, we create a [Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ with the operation **Remove Tag**.
 
 Select the Customer (=Account/Contact) or a Lead for which you want to remove the tag.
 
@@ -45,7 +47,7 @@ For example: I have a tag _'Lead'_ and I give it a score of 10. This means that 
 
 ### Set Score
 
-To add a Score from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Set Score**.
+To add a Score from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ with the operation **Set Score**.
 
 Select the Customer (=Account/Contact) or a Lead for which you want to set the score.
 
@@ -55,9 +57,11 @@ Fill in the score you want to set the tag to. This needs to be a number, which c
 
 Now press **Save** to create the _Spotler Job_. This will update the tag with the specified score for the contact in Spotler.
 
+![image](https://github.com/user-attachments/assets/08027e56-9c10-41e8-9007-a943f8908d2f)
+
 ### Increase Score (+)
 
-To increase a Score from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Increase Score (+)**.
+To increase a Score from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ with the operation **Increase Score (+)**.
 
 This is the same as setting a score, but instead of setting a score, we increase the score with the specified number. The number most be positive.
 
@@ -65,7 +69,7 @@ If a tag doesn't exist in Spotler yet, it will be created automatically with a s
 
 ### Decrease Score (-)
 
-To decrease a Score from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)_ with the operation **Increase Score (+)**.
+To decrease a Score from Dynamics 365, we create a _[Spotler Job](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs-nl-NL)_ with the operation **Increase Score (+)**.
 
 This is the same as setting a score, but instead of setting a score, we decrease the score with the specified number. The number most be positive.
 
