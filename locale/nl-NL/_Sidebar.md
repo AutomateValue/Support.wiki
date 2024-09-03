@@ -11,9 +11,9 @@
 
 ### [Marketing List Sync](https://github.com/AutomateValue/Support/wiki/Marketing-List-Sync-nl-NL)
 
-### [Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations-nl-NL)
+### [Tagging & Scoring](https://github.com/AutomateValue/Support/wiki/Tagging-Scoring-nl-NL)
 
-### [Tags en Scores](https://github.com/AutomateValue/Support/wiki/Tagging-Scoring-nl-NL)
+### [Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations-nl-NL)
 
 ## 🧙 Advanced
 

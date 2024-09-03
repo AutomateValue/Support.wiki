@@ -12,6 +12,7 @@ Go directly to:
 
 * [Contact Sync](https://github.com/AutomateValue/Support/wiki/Contact-Sync)
 * [Marketing List Sync](https://github.com/AutomateValue/Support/wiki/Marketing-List-Sync)
+* [Tagging & Scoring](https://github.com/AutomateValue/Support/wiki/Tagging-Scoring)
 * [Trigger Automations](https://github.com/AutomateValue/Support/wiki/Trigger-Automations)
 * [Spotler Jobs](https://github.com/AutomateValue/Support/wiki/Spotler-Jobs)
 
