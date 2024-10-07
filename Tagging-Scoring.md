@@ -4,6 +4,7 @@ Spotler supports [Tagging & Scoring](https://helpcenter.spotler.nl/hc/en-us/arti
 
 * **[Tagging contacts](#tagging-contacts)**
 * **[Scoring contacts](#scoring-contacts)**
+* **[Timeline Posts](#timeline-posts)**
 
 ---
 
@@ -77,7 +78,7 @@ If a tag doesn't exist in Spotler yet, it will be created automatically with a s
 
 See [Remove Tag](#remove-tag).
 
-## Timeline
+## Timeline Posts
 
 When a tag or score has been successfully added or changed in Spotler, a post will be added to the [Timeline](https://learn.microsoft.com/en-us/power-apps/user/add-activities) in Dynamics 365. In this way it is clear for the user what has happend with the contact.
 
