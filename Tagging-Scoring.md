@@ -76,3 +76,9 @@ If a tag doesn't exist in Spotler yet, it will be created automatically with a s
 ### Remove Score
 
 See [Remove Tag](#remove-tag).
+
+## Timeline
+
+When a tag or score has been successfully added or changed in Spotler, a post will be added to the [Timeline](https://learn.microsoft.com/en-us/power-apps/user/add-activities) in Dynamics 365. In this way it is clear for the user what has happend with the contact.
+
+![timeline_tag_score](https://github.com/user-attachments/assets/2dc5d7bc-5a7d-47e1-8e0b-b338ffced7ea)
